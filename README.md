@@ -537,6 +537,7 @@ Curated and structured education that leads to leveling up your skills through e
 
 * [Codeacademy](https://www.codecademy.com/) - 🕸🎓 - Free platform for online learning web technologies, computer programming and data science.
 * [Free Code Camp](https://www.freecodecamp.org/) - 🕸🎓 - The king of free coding camps. Learn to code and help nonprofits. Extensive curriculum.
+* [FreeCodingCourses.com](https://www.freecodingcourses.com/) - 🕸 - A curated directory of 112+ free coding courses from 22 platforms (freeCodeCamp, The Odin Project, Harvard CS50, MIT OCW, Coursera, edX, Khan Academy and more). Includes comparison guides, career learning paths, and filters by language, level and platform.
 * [Khan Academy](https://www.khanacademy.org/) - 🕸 - Learn anything for free, forever.
 * [Node School](https://nodeschool.io/) - 🕸 - Open source workshops that teach web software skills. Do them on your own or at a workshop nearby.
 * [Solo Learn](https://www.sololearn.com/) - 🕸 - Learn to code for free using challenges. Offers lessons for multiple programming languages.
