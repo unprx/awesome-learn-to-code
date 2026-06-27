@@ -291,6 +291,7 @@ Programming languages
 * [TechIO](https://tech.io/) - 🕸🏗💪 - Design, share, and learn from community-sourced tutorials quizzes and interactive exercises
 * [The Good Parts of JavaScript and the Web](https://frontendmasters.com/courses/good-parts-javascript-web/) - 💰📼 - Learn the history of JavaScript and details of the language with special attention on functions. Plus how browsers work, how servers work and security. - *Douglas Crockford (Paypal) via Frontend Masters*
 * [The Odin Project](https://www.theodinproject.com/) - 🕸🎓 - A full stack (and open source) Ruby/JS bootcamp
+* [The Odin Project vs Full Stack Open](https://freecodingcourses.com/compare/the-odin-project/full-stack-open) - 🕸 - Side-by-side comparison of two free full-stack curricula: curriculum depth, pacing, community, and who each one fits.
 
 ### [Node.js](https://nodejs.org/)
 
